@@ -1,0 +1,68 @@
+config_version = 20
+
+[bar.default]
+background_opacity = 0.69999998435378075
+concave_edge_corners = false
+margin_ends = 0
+radius = 0
+reserve_space = false
+smart_auto_hide = true
+
+[calendar]
+
+[control_center]
+hidden_tabs = [ "monitor", "weather" ]
+
+    [control_center.calendar]
+    show_events_card = false
+
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[dock]
+enabled = false
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = []
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget]
+
+[shell]
+app_icon_color = "on_surface_variant"
+# Set your own avatar in Noctalia settings.
+avatar_path = ""
+time_format = "{:%I:%M %p}"
+
+    [shell.launcher]
+    categories = false
+    layout = "simple"
+
+[theme]
+builtin = "Catppuccin"
+community_palette = "Oxocarbon"
+mode = "dark"
+source = "builtin"
+wallpaper_scheme = "m3-tonal-spot"
+
+    [theme.templates]
+    builtin_ids = [ "cava", "hyprland", "kitty" ]
+
+# Wallpaper is intentionally left unset - pick your own in Noctalia settings.
+
+[widget.clock]
+format = "{:%I:%M %p}"

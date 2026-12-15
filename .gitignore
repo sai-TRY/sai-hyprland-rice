@@ -1,0 +1,13 @@
+# Local backup copies made by install.sh
+*.bak.*
+
+# Editor / OS junk
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Local-only overrides
+local/
+.secret
